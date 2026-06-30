@@ -1,0 +1,8 @@
+# Dependencies (reinstalled by scripts/setup.sh)
+skills/tldraw-local/app/node_modules/
+
+# Runtime board state — user-specific, do not ship
+skills/tldraw-local/app/data/
+
+# Logs
+*.log

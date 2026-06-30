@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tldraw-local",
+  "owner": {
+    "name": "gptabhinav"
+  },
+  "plugins": [
+    {
+      "name": "tldraw-local",
+      "source": "./",
+      "description": "Draw and read live diagrams on a local tldraw board — architecture diagrams, ERDs, flowcharts, and system designs — entirely on your machine, no cloud MCP required."
+    }
+  ]
+}

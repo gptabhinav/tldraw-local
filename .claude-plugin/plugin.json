@@ -1,0 +1,20 @@
+{
+  "name": "tldraw-local",
+  "version": "1.0.0",
+  "description": "Draw and read live diagrams on a local tldraw board — architecture diagrams, ERDs, flowcharts, and system designs — entirely on your machine, no cloud MCP required.",
+  "author": {
+    "name": "gptabhinav"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/gptabhinav/tldraw-local",
+  "repository": "https://github.com/gptabhinav/tldraw-local.git",
+  "keywords": [
+    "tldraw",
+    "diagram",
+    "whiteboard",
+    "architecture",
+    "system design",
+    "erd",
+    "flowchart"
+  ]
+}
